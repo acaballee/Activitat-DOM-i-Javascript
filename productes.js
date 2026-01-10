@@ -15,12 +15,12 @@ const productes = [
         id: 3,
         nom: "Pastís de Xocolata",
         preu: 3.50,
-        imatge: "img/cafe.png" // Reusing image due to quota
+        imatge: "img/pastis.png"
     },
     {
         id: 4,
         nom: "Entrepà Vegetal",
         preu: 4.00,
-        imatge: "img/te.png" // Reusing image due to quota
+        imatge: "img/entrepa.png"
     }
 ];
